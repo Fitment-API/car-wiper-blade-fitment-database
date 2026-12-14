@@ -1,0 +1,434 @@
+brand,model,modification,mount_type,driver_length,passenger_length,rear_length
+Acura,CDX,"Acura CDX [RH4/5] 07.16-04.22","Hook 9x3",650,450,250
+Acura,CSX,"Acura CSX 01.05-12.11","Hook 9x3",650,600,
+Acura,EL,"Acura EL 05.00-02.05","Hook 9x3",600,400,
+Acura,ILX,"Acura ILX [DE1/2/3] 04.14-12.22","Hook 9x3",650,475,
+Acura,Integra,"Acura Integra 01.22→","Push Button 16mm",600,475,
+Acura,MDX,"Acura MDX [YD1] 01.01-12.06","Hook 9x3",600,530,
+Acura,MDX,"Acura MDX [YD2] 09.06-04.13","Hook 9x3",650,530,300
+Acura,MDX,"Acura MDX [YD3,YD4,YD8/9/YE1] 05.13→","Hook 9x3",650,500,350
+Acura,NSX,"Acura NSX [NC1] 05.16-11.21","Hook 9x3",550,550,
+Acura,RDX,"Acura RDX [TB1/2] 04.06-08.12","Hook 9x3",650,400,350
+Acura,RDX,"Acura RDX [TB3/4] 09.12-05.18","Hook 9x3",650,400,
+Acura,RDX,"Acura RDX [TC1/2] 05.18→","Hook 9x3",650,450,300
+Acura,RLX,"Acura RLX 01.13-02.21","Hook 9x3",650,500,
+Acura,RSX,"Acura RSX [DC] 10.01-12.06","Hook 9x3",600,500,500
+Acura,TL,"Acura TL II [UA6-UA7] 10.03-12.11","Hook 9x3",650,475,
+Acura,TLX,"Acura TLX I [UB1_] 04.14-06.17","Hook 9x3",650,400,
+Acura,TLX,"Acura TLX I Рестайлинг 04.17-12.19","Hook 9x3",650,430,
+Acura,TLX,"Acura TLX II [UB5_] 08.20→","Hook 9x3",650,500,
+Acura,TSX,"Acura TSX [CL] 09.03-08.08","Hook 9x3",650,400,
+Acura,TSX,"Acura TSX [CU2] 03.08-05.14","Hook 9x3",600,550,300
+Acura,ZDX,"Acura ZDX I [YB1] 09.09-12.13","Hook 9x3",650,475,
+Acura,ZDX,"Acura ZDX II 02.24→",AeroClip,,,280
+Audi,100,"AUDI 100 C3 08.82-11.90","Hook 9x3",530,530,500
+Audi,100,"AUDI 100 C4 12.90-07.94","Hook 9x3",550,550,
+Audi,200,"AUDI 200 C3 09.83-12.91","Hook 9x3",530,530,
+Audi,80,"AUDI 80 B3 06.86-09.91","Hook 9x3",530,530,
+Audi,80,"AUDI 80 B4 09.91-01.96","Hook 9x3",530,530,400
+Audi,90,"AUDI 90 B3/B4 08.84-09.91","Hook 9x3",530,530,
+Audi,A1,"Audi A1 [8X] 05.10-10.18","Push Button 16mm",600,390,380
+Audi,A1,"Audi A1 [GBA,GBH] Sportback 07.18-11.23","Push Button 16mm",650,450,280
+Audi,A2,"AUDI A2 [8Z0] 07.01-08.05","Side Pin 22mm",750,,
+Audi,A2,"Audi A2 [8Z0] 09.99-06.01","Large Hook 12x4",750,,
+Audi,A3,"AUDI A3 [8L1] 09.96-06.03","Hook 9x3",530,475,380
+Audi,A3,"AUDI A3 [8P1] 05.03-11.04","Side Pin 22mm",600,480,340
+Audi,A3,"AUDI A3 [8P1] 12.04-03.13","Pinch Tab",600,480,337
+Audi,A3,"AUDI A3 [8V1] 04.12-06.20","Push Button 16mm",650,450,335
+Audi,A3,"AUDI A3 Limousine [8VS, 8VM] 05.13-03.20","Push Button 16mm",650,480,
+Audi,A3,"AUDI A3 Limousine [8YS] 04.20→",AeroClip,650,475,
+Audi,"A3 Cabrio","AUDI A3 Cabrio [8P7] 04.08-05.13","Pinch Tab",600,480,
+Audi,"A3 Cabrio","Audi A3 Cabrio [8V7] 10.13-11.22","Push Button 16mm",650,450,
+Audi,"A3 Sportback","AUDI A3 Sportback [8PA] 09.04-11.04","Side Pin 22mm",600,480,
+Audi,"A3 Sportback","AUDI A3 Sportback [8PA] 12.04-03.13","Pinch Tab",600,480,
+Audi,"A3 Sportback","AUDI A3 Sportback [8VA] 09.12-10.19","Push Button 16mm",650,450,320
+Audi,"A3 Sportback","AUDI A3 Sportback [8YA] 11.19→",AeroClip,650,475,
+Audi,A4,"AUDI A4 [B5, 8D2] 11.94-10.01","Hook 9x3",537,530,
+Audi,A4,"AUDI A4 [B6, 8E2] 03.01-10.03","Special PJ",550,550,
+Audi,A4,"AUDI A4 [B6, 8E2] 10.00-03.01","Hook 9x3",530,530,
+Audi,A4,"AUDI A4 [B6, 8E2] 11.03-12.04","Pin Lock",550,550,
+Audi,A4,"AUDI A4 [B7, 8EC] 11.04-06.08","Pin Lock",550,550,
+Audi,A4,"AUDI A4 [B8, 8K2] 11.07-12.15","Push Button 16mm",600,500,
+Audi,A4,"Audi A4 [B9, 8W2] 05.15-07.24","Push Button 16mm",600,500,
+Audi,"A4 Allroad","AUDI A4 Allroad [8WH, 8WJ] 08.20→","Push Button 16mm",600,500,380
+Audi,"A4 Allroad","AUDI A4 Allroad [B8, 8KH] 04.09-05.16","Push Button 16mm",600,500,400
+Audi,"A4 Allroad","AUDI A4 Allroad [B9, 8WH] 01.16→","Push Button 16mm",600,500,380
+Audi,"A4 Avant","AUDI A4 Avant [B5,8D5] 08.98-09.01","Hook 9x3",550,530,380
+Audi,"A4 Avant","AUDI A4 Avant [B6, 8E5] 09.01-10.03","Special PJ",550,550,343
+Audi,"A4 Avant","AUDI A4 Avant [B6,8E5] 11.03-12.04","Pin Lock",550,550,343
+Audi,"A4 Avant","AUDI A4 Avant [B7,8ED] 11.04-06.08","Pin Lock",550,550,343
+Audi,"A4 Avant","AUDI A4 Avant [B8,8K5] 04.08-12.15","Push Button 16mm",600,500,400
+Audi,"A4 Avant","AUDI A4 Avant [B9, 8W5, 8WD] 05.15→","Push Button 16mm",600,500,380
+Audi,"A4 Cabriolet","AUDI A4 Cabriolet [B6, 8H7] 04.02-11.03","Special PJ",550,550,
+Audi,"A4 Cabriolet","AUDI A4 Cabriolet [B6, 8H7] 12.03-06.06","Pin Lock",550,570,
+Audi,"A4 Cabriolet","AUDI A4 Cabriolet [B7, 8HE] 11.05-03.09","Pin Lock",550,580,
+Audi,A5,"Audi A5 [B10] 07.24→","Push Button 16mm",630,500,
+Audi,"A5 Avant","Audi A5 Avant [B10] 07.24→","Push Button 16mm",630,500,
+Audi,"A5 Cabrio","AUDI A5 Cabrio [8F7] 03.09-01.17","Push Button 16mm",600,530,
+Audi,"A5 Cabrio","Audi A5 Cabrio [F57] 11.16-07.24","Push Button 16mm",600,530,
+Audi,"A5 Coupe","AUDI A5 Coupe [8T3] 06.07-10.07","Push Button 19mm",600,500,
+Audi,"A5 Coupe","AUDI A5 Coupe [8T3] 11.07-01.17","Push Button 16mm",600,500,
+Audi,"A5 Coupe","Audi A5 Coupe [F53] 06.16-07.24","Push Button 16mm",600,500,
+Audi,"A5 Sportback","AUDI A5 Sportback [8TA] 05.09-01.17","Push Button 16mm",600,500,
+Audi,"A5 Sportback","Audi A5 Sportback [F5A, F5F] 06.16-07.24","Push Button 16mm",600,500,
+Audi,A6,"AUDI A6 [C4, 4A2] 06.94-10.97","Hook 9x3",550,550,
+Audi,A6,"AUDI A6 [C5, 4B2] 04.97-05.01","Hook 9x3",550,550,
+Audi,A6,"AUDI A6 [C5, 4B2] 06.01-01.05","Pin Lock",550,550,
+Audi,A6,"AUDI A6 [C6, 4F2] 04.04-03.11",Claw,550,550,
+Audi,A6,"AUDI A6 [C7, 4G2] 03.11-09.14","Push Button 16mm",650,530,
+Audi,A6,"AUDI A6 [C7, 4G2] 09.14-09.18","Push Button 16mm",650,530,
+Audi,A6,"Audi A6 [C8, 4K] 02.18-12.22","Push Button 16mm",625,500,
+Audi,A6,"Audi A6 [C9] 01.25→","Push Button 16mm",630,500,
+Audi,"A6 Allroad","AUDI A6 Allroad [4AH] 11.18→","Push Button 16mm",630,500,
+Audi,"A6 Allroad","AUDI A6 Allroad [C5, 4BH] 01.01-08.05","Pin Lock",550,550,380
+Audi,"A6 Allroad","AUDI A6 Allroad [C5, 4BH] 05.00-12.00","Hook 9x3",550,530,380
+Audi,"A6 Allroad","AUDI A6 Allroad [C6, 4FH] 05.06-08.11",Claw,550,550,345
+Audi,"A6 Allroad","AUDI A6 Allroad [C7, 4GH] 01.12-09.18","Push Button 16mm",650,530,400
+Audi,"A6 Avant","AUDI A6 Avant [C5, 4B5] 04.97-05.01","Hook 9x3",550,550,380
+Audi,"A6 Avant","AUDI A6 Avant [C5, 4B5] 06.01-01.05","Pin Lock",550,550,380
+Audi,"A6 Avant","AUDI A6 Avant [C6, 4F5] 03.05-08.11",Claw,555,555,345
+Audi,"A6 Avant","Audi A6 Avant [C7, 4G5] 05.11-09.18","Push Button 16mm",640,530,400
+Audi,"A6 Avant","AUDI A6 Avant [C8, 4K, 4A5] 02.18→","Push Button 16mm",625,500,
+Audi,"A6 Avant","Audi A6 Avant [C9, 4K, 4A5] 01.25→","Push Button 16mm",630,500,
+Audi,"A6 e-tron","Audi A6 e-tron [GH5,GHA] 07.24→","Push Button 16mm",650,500,
+Audi,A7,"AUDI A7 [C7, 4GA] 10.10-05.18","Push Button 16mm",645,530,
+Audi,A7,"Audi A7 [C8, 4K8] 10.17→","Push Button 16mm",625,500,
+Audi,A8,"AUDI A8 [D2, 4D2] 06.94-09.02","Hook 9x3",550,500,
+Audi,A8,"AUDI A8 [D3, 4E] 10.02-07.10","Pin Lock",600,600,
+Audi,A8,"AUDI A8 [D4, 4H] 11.09-01.18","Push Button 16mm",680,520,
+Audi,A8,"AUDI A8 [D5, 4N] 08.17→","Push Button 16mm",630,500,
+Audi,Cabriolet,"AUDI Cabriolet [B4, 8G7] 05.97-08.00","Hook 9x3",550,550,
+Audi,Coupe,"AUDI Coupe B3 10.88-12.96","Hook 9x3",530,530,
+Audi,e-tron,"Audi e-tron Crossover [GEN] 09.18→","Push Button 16mm",650,500,330
+Audi,e-tron,"Audi e-tron Sedan GT [GEA] 10.20→","Push Button 16mm",650,500,
+Audi,"E5 Sportback","Audi E5 Sportback 05.25→",,,,
+Audi,Q2,"Audi Q2 [GAB, GAG] 06.16→","Push Button 16mm",600,480,330
+Audi,"Q2 e-tron","Audi Q2 e-tron 11.19→","Push Button 19mm",600,480,
+Audi,Q3,"AUDI Q3 [8UB, 8UG] 06.11-10.18",,,,
+Audi,Q3,"Audi Q3 [F3B, F3N] 07.18→","Push Button 16mm",630,500,330
+Audi,"Q3 Sportback","Audi Q3 Sportback [F3N] 08.19→","Push Button 16mm",630,500,
+Audi,"Q4 e-tron","Audi Q4 e-tron [F4B,F4N] 01.22→","Push Button 16mm",700,450,330
+Audi,Q5,"Audi Q5 I [8RВ] 11.08-12.17","Push Button 16mm",600,500,330
+Audi,Q5,"Audi Q5 II [FYB, FYG] 05.16-08.24","Push Button 16mm",630,500,380
+Audi,Q5,"Audi Q5 III [80A,GUB] 09.24→","Push Button 16mm",630,500,
+Audi,"Q5 e-tron","Audi Q5 e-tron 11.21→","Push Button 16mm",700,430,
+Audi,Q6,"AUDI Q6 10.22→","Push Button 16mm",650,530,330
+Audi,"Q6 e-tron","Audi Q6 e-tron [GFB] 11.23→","Push Button 16mm",650,530,
+Audi,Q7,"AUDI Q7 [4LB] 03.06-08.15","Pinch Tab",650,650,340
+Audi,Q7,"AUDI Q7 [4M] 01.15-07.19","Push Button 16mm",680,515,380
+Audi,Q7,"Audi Q7 [4M] 08.19→","Push Button 12mm",650,515,
+Audi,Q8,"Audi Q8 [4MN] 06.18→","Push Button 16mm",650,500,400
+Audi,"Q8 e-tron","Audi Q8 e-tron [GET] 11.22→","Push Button 16mm",630,500,400
+Audi,R8,"AUDI R8 [422,423] 04.07-07.15",Claw,600,550,
+Audi,R8,"Audi R8 [427,429] Spyder 02.10-07.15",Claw,500,600,
+Audi,R8,"Audi R8 [4S3] 07.15→","Push Button 19mm",600,550,
+Audi,R8,"Audi R8 [4S9] Spyder 05.16→","Push Button 19mm",600,550,
+Audi,"RS e-tron GT","Audi RS e-tron GT 05.21→","Push Button 16mm",630,500,
+Audi,RS3,"AUDI RS3 [8PA] Sportback 01.11-12.12","Pinch Tab",600,480,
+Audi,RS3,"Audi RS3 [8VA] Sportback 02.15-06.21","Push Button 16mm",650,450,330
+Audi,RS3,"Audi RS3 [8VS] Limousine 02.17→","Push Button 16mm",650,480,
+Audi,RS3,"Audi RS3 [8YA] Sportback 07.21→",AeroClip,650,475,300
+Audi,RS4,"AUDI RS4 [B7, 8EC] 11.05-06.08","Pin Lock",550,550,
+Audi,RS4,"AUDI RS4 Avant [B5, 8D5] 05.00-09.01","Hook 9x3",530,530,380
+Audi,RS4,"AUDI RS4 Avant [B7, 8ED] 05.06-06.08","Pin Lock",550,550,
+Audi,RS4,"AUDI RS4 Avant [B8, 8K5] 05.12-08.15","Push Button 16mm",600,500,400
+Audi,RS4,"Audi RS4 Avant [B9, 8W5] 09.17-01.24","Push Button 16mm",600,500,400
+Audi,RS4,"AUDI RS4 Cabriolet [B7, 8HE] 05.06-01.08","Pin Lock",550,550,
+Audi,RS5,"AUDI RS5 [8F7] Cabriolet 11.12-08.15","Push Button 16mm",600,530,
+Audi,RS5,"AUDI RS5 [8T3] Coupe 03.10-08.15","Push Button 16mm",600,500,
+Audi,RS5,"Audi RS5 [F53] Coupe 03.17→","Push Button 16mm",600,500,
+Audi,RS5,"Audi RS5 [F5A] Sportback 06.18→","Push Button 16mm",600,500,
+Audi,RS6,"Audi RS6 [C5, 4B4] 07.02-09.04","Pin Lock",550,550,
+Audi,RS6,"AUDI RS6 [C5, 4B6] Avant 05.02-09.04","Hook 9x3",550,530,340
+Audi,RS6,"AUDI RS6 [C6, 4F2] 09.08-08.10",Claw,555,555,
+Audi,RS6,"AUDI RS6 [C6, 4F2] Avant 04.08-08.10",Claw,555,555,380
+Audi,RS6,"AUDI RS6 [C7, 4G5] Avant 01.13-09.18","Push Button 16mm",640,530,400
+Audi,RS6,"AUDI RS6 [C8] Avant 10.18→","Push Button 16mm",630,500,400
+Audi,RS7,"AUDI RS7 [4GA] Sportback 05.13-04.18","Push Button 16mm",650,530,
+Audi,RSQ3,"Audi RSQ3 [8UB] 10.13-11.19","Push Button 16mm",600,500,400
+Audi,RSQ8,"Audi RSQ8 11.19→","Push Button 16mm",650,500,400
+Audi,S1,"Audi S1 [8X] 01.14-11.19","Push Button 16mm",600,390,380
+Audi,S1,"Audi S1 [8X] Sportback 01.14-11.18","Push Button 16mm",600,390,280
+Audi,S3,"AUDI S3 [8L1] 08.98-06.03","Hook 9x3",530,475,380
+Audi,S3,"AUDI S3 [8P1] 11.06-03.13","Pinch Tab",600,475,
+Audi,S3,"AUDI S3 [8PA] Sportback 07.08-03.13","Pinch Tab",600,475,340
+Audi,S3,"Audi S3 [8V1] 11.12-11.21","Push Button 16mm",650,450,
+Audi,S3,"Audi S3 [8V7] Cabriolet 05.14-10.21","Push Button 16mm",650,450,
+Audi,S3,"AUDI S3 [8VA] Sportback 05.13→","Push Button 16mm",650,450,330
+Audi,S3,"Audi S3 [8VS] Limousine 10.13-11.22","Push Button 16mm",650,480,
+Audi,S4,"AUDI S4 [B5, 8D2] 08.98-10.00","Hook 9x3",530,530,
+Audi,S4,"AUDI S4 [B5, 8D2] 11.00-09.01","Special PJ",550,550,
+Audi,S4,"AUDI S4 [B6, 8E2] 03.03-10.03","Special PJ",550,550,
+Audi,S4,"AUDI S4 [B6, 8E2] 03.03-12.04","Pin Lock",550,550,
+Audi,S4,"AUDI S4 [B7, 8EC] 11.04-06.08","Pin Lock",550,550,
+Audi,S4,"AUDI S4 [B8, 8K2] 01.08-12.15","Push Button 16mm",600,500,
+Audi,S4,"Audi S4 [B9, 8W2] 05.16→","Push Button 16mm",600,500,
+Audi,"S4 Avant","AUDI S4 Avant [B5, 8D5] 10.97-09.01","Hook 9x3",530,530,380
+Audi,"S4 Avant","AUDI S4 Avant [B6, 8E5] 03.03-10.03","Special PJ",550,550,340
+Audi,"S4 Avant","AUDI S4 Avant [B6, 8E5] 11.03-12.04","Pin Lock",550,550,340
+Audi,"S4 Avant","AUDI S4 Avant [B7, 8ED] 11.04-06.08","Pin Lock",550,550,340
+Audi,"S4 Avant","AUDI S4 Avant [B8, 8K5] 03.09-12.15","Push Button 16mm",600,500,400
+Audi,"S4 Avant","AUDI S4 Avant [B9, 8W5] 05.16→","Push Button 16mm",600,500,380
+Audi,"S4 Cabriolet","AUDI S4 Cabriolet [B7, 8H7] 02.04-06.06","Pin Lock",550,570,
+Audi,"S4 Cabriolet","AUDI S4 Cabriolet [B7, 8HE] 01.06-03.09","Pin Lock",550,570,
+Audi,"S5 Coupe","AUDI S5 Coupe [8T3] [F53] 07.16→","Push Button 16mm",600,500,
+Audi,"S5 Coupe","AUDI S5 Coupe [8T3] 11.07-01.17","Push Button 16mm",600,500,
+Audi,"S5 Sportback","AUDI S5 Sportback [8TA] 01.10-01.17","Push Button 16mm",600,500,
+Audi,"S5 Sportback","AUDI S5 Sportback [F5A] 07.16→","Push Button 16mm",600,500,
+Audi,S6,"AUDI S6 [C5, 4B4] 09.99-05.01","Hook 9x3",550,530,
+Audi,S6,"AUDI S6 [C6, 4F2] 06.06-08.11",Claw,555,555,
+Audi,S6,"AUDI S6 [C7, 4G2] 04.12-09.18","Push Button 16mm",650,530,
+Audi,"S6 Avant","AUDI S6 Avant [C5, 4B6] 09.99-05.01","Hook 9x3",550,530,415
+Audi,"S6 Avant","AUDI S6 Avant [C6, 4F5] 06.06-03.12",Claw,555,555,340
+Audi,"S6 Avant","AUDI S6 Avant [C7, 4G5] 04.12-09.18","Push Button 16mm",650,530,400
+Audi,"S7 Sportback","AUDI S7 Sportback [4GA] 04.12-05.18","Push Button 16mm",650,530,
+Audi,"S7 Sportback","AUDI S7 Sportback [4K] 01.18→","Push Button 16mm",630,500,
+Audi,S8,"AUDI S8 [4E2] 06.06-07.10","Pin Lock",600,600,
+Audi,S8,"AUDI S8 [D2, 4D2] 09.96-09.02","Hook 9x3",550,530,
+Audi,S8,"Audi S8 [D4, 4H] 04.12-11.17","Push Button 16mm",680,500,
+Audi,S8,"AUDI S8 [D5, 4N] 06.19→","Push Button 16mm",630,500,
+Audi,SQ2,"Audi SQ2 07.18→","Push Button 16mm",600,480,
+Audi,SQ5,"AUDI SQ5 [8RB] 12.12-05.17","Push Button 16mm",600,500,330
+Audi,SQ5,"AUDI SQ5 [FYB] 11.16→","Push Button 16mm",630,500,380
+Audi,SQ7,"Audi SQ7 06.17→","Push Button 16mm",610,500,
+Audi,SQ8,"Audi SQ8 06.19→","Push Button 16mm",650,500,400
+Audi,"TT Coupe","AUDI TT Coupe [8J3] 07.06-08.15","Pinch Tab",550,530,
+Audi,"TT Coupe","AUDI TT Coupe [8N3] 07.98-09.03","Hook 9x3",530,530,
+Audi,"TT Coupe","AUDI TT Coupe [8N3] 10.03-06.06","Side Pin 22mm",530,530,
+Audi,"TT Coupe","Audi TT Coupe [8S, FV9] 09.14-11.23","Push Button 16mm",600,530,
+Audi,"TT Roadster","AUDI TT Roadster [8J9] 02.07-06.14","Pinch Tab",550,530,
+Audi,"TT Roadster","AUDI TT Roadster [8N9] 03.99-09.03","Hook 9x3",530,530,
+Audi,"TT Roadster","AUDI TT Roadster [8N9] 10.03-06.06","Side Pin 22mm",530,530,
+Audi,"TT Roadster","Audi TT Roadster [8S, FV9] 11.14-11.23","Push Button 16mm",600,530,
+Audi,"TT RS Roadster","AUDI TT RS Roadster [8J9] 07.09-06.14","Pinch Tab",550,530,
+Audi,"TT RS Roadster","AUDI TT RS Roadster [8S, FV9] 05.16→","Push Button 16mm",600,530,
+Audi,V8,"AUDI V8 10.88-02.94","Hook 9x3",550,530,
+Bentley,Arnage,"Bentley Arnage II [RBS] 01.05-08.09","Pin Lock",600,600,
+Bentley,Arnage,"Bentley Arnage II [RBS] 04.98-12.04","Hook 9x3",600,600,
+Bentley,Azure,"Bentley Azure I 09.95-06.06","Hook 9x3",550,550,
+Bentley,Azure,"Bentley Azure II [RBS] 06.06-12.11","Pin Lock",600,600,
+Bentley,Bentayga,"Bentley Bentayga [4V1] 10.15-10.20","Push Button 16mm",680,520,400
+Bentley,Bentayga,"Bentley Bentayga [4V1] 10.20-10.24","Push Button 16mm",680,520,400
+Bentley,Brooklands,"Bentley Brooklands 03.08-12.11","Hook 9x3",600,600,
+Bentley,Continental,"Bentley Continental Flying Spur [3W] 03.05-08.15","Pin Lock",600,600,
+Bentley,Continental,"Bentley Continental GT [393,394] 01.11-08.17","Pin Lock",580,590,
+Bentley,Continental,"Bentley Continental GT [3S3] 09.17→","Push Button 16mm",600,550,
+Bentley,Continental,"Bentley Continental GT [3W] 06.03-12.10","Pin Lock",590,580,
+Bentley,Continental,"Bentley Continental GTC [3W] 12.06-12.17","Pin Lock",590,580,
+Bentley,"Flying Spur","Bentley Flying Spur [3W] 03.13-12.19","Pin Lock",600,600,
+Bentley,"Flying Spur","Bentley Flying Spur [ZG2] 04.19→","Push Button 16mm",600,530,
+Bentley,"Mulliner Bacalar","Bentley Mulliner Bacalar 03.20→",,,,
+Bentley,Mulsanne,"Bentley Mulsanne [3Y] 09.09-11.21","Push Button 16mm",600,530,
+BMW,i3,"BMW i3 [I01] 11.13-11.23","Side Pin 22mm",750,530,290
+BMW,i4,"BMW i4 [G26] 01.22→","Pinch Tab",600,475,
+BMW,i5,"BMW i5 [G60] 11.23→","Pinch Tab",650,475,
+BMW,i7,"BMW i7 [G70] 01.22→","Pinch Tab",650,475,
+BMW,i8,"BMW i8 [I12] 06.14-06.20","Side Pin 22mm",750,600,
+BMW,i8,"BMW i8 [I15] Roadster 03.18-06.20","Side Pin 22mm",750,600,
+BMW,iX,"BMW iX [I20] 07.21→","Push Button Aquablade",700,550,
+BMW,iX1,"BMW iX1 [U11] 11.22→","Push Button 16mm",650,400,300
+BMW,iX2,"BMW iX2 [U10] 11.23→",VATL5.1,600,500,
+BMW,iX3,"BMW iX3 [G08] 09.20→",DNTL1.1,650,500,280
+BMW,"Serie 1","BMW 1 [E81,E87] 09.04-06.11","Pinch Tab",500,500,287
+BMW,"Serie 1","BMW 1 [F20, F21] 09.11-06.19","Pinch Tab",550,450,300
+BMW,"Serie 1","BMW 1 [F40] 07.19-07.24",AeroClip,650,425,
+BMW,"Serie 1","BMW 1 [F52] 11.17-07.23","Push Button 16mm",650,425,
+BMW,"Serie 1","BMW 1 [F70,F74] 07.24→","Push Button 16mm",650,425,350
+BMW,"Serie 1 Cabrio","BMW 1 Cabrio [E88] 03.08-12.13","Pinch Tab",500,500,
+BMW,"Serie 1 Coupe","BMW 1 Coupe [E82] 10.07-10.13","Pinch Tab",500,500,
+BMW,"Serie 2 Active Tourer","BMW 2 Active Tourer [F45] 09.14-10.21","Push Button 19mm",650,480,300
+BMW,"Serie 2 Active Tourer","BMW 2 Active Tourer [U06] 11.21→","Push Button 19mm",650,430,
+BMW,"Serie 2 Cabrio","BMW 2 Cabrio [F23] 09.14-12.21","Pinch Tab",550,450,
+BMW,"Serie 2 Coupe","BMW 2 Coupe [F22,F87] 09.13-10.21","Pinch Tab",550,450,
+BMW,"Serie 2 Coupe","BMW 2 Coupe [G42] 11.21→","Pinch Tab",600,475,
+BMW,"Serie 2 Coupe","BMW 2 Gran Coupe[F44] 11.19→",AeroClip,650,425,
+BMW,"Serie 2 Gran Tourer","BMW 2 Gran Tourer [F46] 03.15-10.21","Push Button 19mm",650,480,283
+BMW,"Serie 3","BMW 3 [E30] 09.82-06.94","Hook 9x3",500,500,
+BMW,"Serie 3","BMW 3 [E36] 09.90-08.00","Hook 9x3",530,500,
+BMW,"Serie 3","BMW 3 [E46] 04.98-03.05","Hook 9x3",580,500,
+BMW,"Serie 3","BMW 3 [E90] 03.05-08.09","Side Pin 22mm",600,480,
+BMW,"Serie 3","BMW 3 [E90] 09.09-01.12","Pinch Tab",600,480,
+BMW,"Serie 3","BMW 3 [F30] 02.12-10.18","Pinch Tab",600,480,
+BMW,"Serie 3","BMW 3 [G20,G80] 11.18→","Pinch Tab",600,480,
+BMW,"Serie 3 Cabrio","BMW 3 Cabrio [E36] 03.93-11.99","Hook 9x3",530,500,
+BMW,"Serie 3 Cabrio","BMW 3 Cabrio [E46] 03.00-08.06","Hook 9x3",580,500,
+BMW,"Serie 3 Cabrio","BMW 3 Cabrio [E93] 09.06-08.09","Side Pin 22mm",600,450,
+BMW,"Serie 3 Cabrio","BMW 3 Cabrio [E93] 09.09-12.13","Pinch Tab",600,400,
+BMW,"Serie 3 Compact","BMW 3 Compact [E36] 03.94-09.00","Hook 9x3",530,500,450
+BMW,"Serie 3 Compact","BMW 3 Compact [E46] 06.01-12.04","Hook 9x3",580,500,450
+BMW,"Serie 3 Coupe","BMW 3 Coupe [E36] 10.91-04.99","Hook 9x3",530,500,
+BMW,"Serie 3 Coupe","BMW 3 Coupe [E46] 04.98-05.06","Hook 9x3",580,500,
+BMW,"Serie 3 Coupe","BMW 3 Coupe [E92] 09.06-08.09","Side Pin 22mm",600,450,
+BMW,"Serie 3 Coupe","BMW 3 Coupe [E92] 09.09-12.13","Pinch Tab",600,450,
+BMW,"Serie 3 GT","BMW 3 GT [F34] 03.13-10.21","Pinch Tab",600,480,
+BMW,"Serie 3 Touring","BMW 3 Touring [E36] 01.95-04.99","Hook 9x3",530,500,380
+BMW,"Serie 3 Touring","BMW 3 Touring [E46] 10.99-09.05","Hook 9x3",580,500,300
+BMW,"Serie 3 Touring","BMW 3 Touring [E91] 09.05-08.09","Side Pin 22mm",600,480,340
+BMW,"Serie 3 Touring","BMW 3 Touring [E91] 09.09-05.12","Pinch Tab",600,480,340
+BMW,"Serie 3 Touring","BMW 3 Touring [F31] 06.12-06.19","Pinch Tab",600,480,280
+BMW,"Serie 3 Touring","BMW 3 Touring [G21,G81] 07.19→","Pinch Tab",600,475,285
+BMW,"Serie 4","BMW 4 [F32, F33] 07.13-10.20","Pinch Tab",600,450,
+BMW,"Serie 4","BMW 4 [G22,G23,G82] 07.20-03.23","Pinch Tab",600,475,
+BMW,"Serie 4","BMW 4 [G22,G82] Coupe 07.20→","Pinch Tab",600,480,
+BMW,"Serie 4","BMW 4 Gran Coupe [F36] 05.14-09.20","Pinch Tab",600,450,
+BMW,"Serie 4","BMW 4 Gran Coupe [G26] 07.21→","Pinch Tab",600,475,
+BMW,"Serie 5","BMW 5 [E34] 09.89-12.95",Special,600,600,
+BMW,"Serie 5","BMW 5 [E39] 09.95-07.03","Special PJ",640,560,
+BMW,"Serie 5","BMW 5 [E60] 07.03-02.10","Top lock",600,580,
+BMW,"Serie 5","BMW 5 [F10] 01.10-10.16","Side Pin 17mm",650,450,
+BMW,"Serie 5","BMW 5 [G30] 11.16-09.23","Push Button 19mm",650,480,
+BMW,"Serie 5","BMW 5 [G60/G61/G68] 11.23→","Pinch Tab",650,475,
+BMW,"Serie 5 GT","BMW 5 GT [F07] 10.09-08.17","Side Pin 17mm",650,450,
+BMW,"Serie 5 Touring","BMW 5 Touring [E34] 09.89-12.95",Special,600,600,438
+BMW,"Serie 5 Touring","BMW 5 Touring [E39] 12.96-05.04","Special PJ",640,560,425
+BMW,"Serie 5 Touring","BMW 5 Touring [E61] 05.04-08.10","Top lock",600,580,365
+BMW,"Serie 5 Touring","BMW 5 Touring [F11] 09.10-02.17","Side Pin 17mm",650,450,350
+BMW,"Serie 5 Touring","BMW 5 Touring [G31] 11.16-11.23","Push Button 19mm",650,480,350
+BMW,"Serie 6","BMW 6 [E63] 01.04-07.10","Top lock",600,550,
+BMW,"Serie 6","BMW 6 [F06] Gran Coupe 09.11-09.18","Side Pin 17mm",650,430,
+BMW,"Serie 6","BMW 6 [F13] 10.09-09.18","Side Pin 17mm",650,430,
+BMW,"Serie 6","BMW 6 [G32] Gran Turismo 10.17→","Push Button 19mm",650,450,
+BMW,"Serie 6 Cabrio","BMW 6 Cabrio [E64] 04.04-07.10","Top lock",600,580,
+BMW,"Serie 6 Cabrio","BMW 6 Cabrio [F12] 10.11-05.18","Side Pin 17mm",650,430,
+BMW,"Serie 7","BMW 7 [E32] 12.86-09.94",Special,600,600,
+BMW,"Serie 7","BMW 7 [E38] 06.94-12.01",Special,600,630,
+BMW,"Serie 7","BMW 7 [E65, E66] 11.01-10.08",Special,625,625,
+BMW,"Serie 7","BMW 7 [F01, F02, F03, F04] 11.08-12.15","Side Pin 17mm",650,480,
+BMW,"Serie 7","BMW 7 [G11, G12] 11.15-10.22","Push Button 19mm",650,480,
+BMW,"Serie 7","BMW 7 [G70] 04.22→","Pinch Tab",650,475,
+BMW,"Serie 8","BMW 8 [E31] 07.89-12.99",Special,600,600,
+BMW,"Serie 8","BMW 8 [G14,G15,F91,F92] 11.18→","Push Button 19mm",650,400,
+BMW,"Serie 8","BMW 8 [G16] 06.19-03.23","Push Button 19mm",650,400,
+BMW,"Serie M","BMW M [E39] 10.98-07.03","Special PJ",640,560,
+BMW,"Serie M","BMW M [E60, E63] 11.04-03.10","Top lock",600,580,
+BMW,"Serie M","BMW M M3 [F80] 06.14-10.18","Pinch Tab",600,480,
+BMW,"Serie M","BMW M M4 [F82,F83] 06.14-10.20","Pinch Tab",600,450,
+BMW,"Serie M","BMW M M5 [G90,G91] 06.24→","Pinch Tab",650,475,
+BMW,"Serie M Cabrio","BMW M Cabrio [E46] 04.01-08.06","Hook 9x3",580,500,
+BMW,"Serie M Cabrio","BMW M Cabrio [E64] 11.06-07.10","Top lock",600,580,
+BMW,"Serie M Cabrio","BMW M Cabrio [E93] 03.08-08.09","Side Pin 22mm",600,450,
+BMW,"Serie M Cabrio","BMW M Cabrio [E93] 09.09-12.13","Pinch Tab",600,400,
+BMW,"Serie M Coupe","BMW M Coupe [E46] 09.00-05.06","Hook 9x3",580,500,
+BMW,"Serie M Coupe","BMW M Coupe [E92] 05.07-12.13","Side Pin 22mm",600,450,
+BMW,"Serie M Coupe","BMW M Coupe [G87] 10.22→","Pinch Tab",600,475,
+BMW,X1,"BMW X1 [E84] 10.09-06.15","Pinch Tab",600,480,330
+BMW,X1,"BMW X1 [F48, F49] 09.15-11.22","Push Button 16mm",650,400,335
+BMW,X1,"BMW X1 [U11/U12] 12.22→","Push Button 16mm",650,400,300
+BMW,X2,"BMW X2 [F39] 11.17-11.23",VATL5.1,600,500,335
+BMW,X2,"BMW X2 [U10] 10.23→","Push Button 16mm",600,475,
+BMW,X3,"BMW X3 [E83] 01.04-08.11","Hook 9x3",550,500,350
+BMW,X3,"BMW X3 [F25] 09.10-08.17","Side Pin 22mm",650,500,330
+BMW,X3,"BMW X3 [G01, F97] 11.17→",DNTL1.1,650,500,302
+BMW,X3,"BMW X3 [G45] 05.24→","Push Button 16mm",600,500,300
+BMW,X4,"BMW X4 [F26] 04.14-03.18","Side Pin 22mm",650,500,
+BMW,X4,"BMW X4 [G02, F98] 04.18→",DNTL1.1,650,500,
+BMW,X5,"BMW X5 [E53] 03.99-10.06","Hook 9x3",600,550,438
+BMW,X5,"BMW X5 [E70] 04.12-06.13","Push Button 19mm",600,500,380
+BMW,X5,"BMW X5 [E70] 11.06-03.12","Side Pin 22mm",600,500,380
+BMW,X5,"BMW X5 [F15,F85] 11.13-07.18","Hook 9x3",600,500,300
+BMW,X5,"BMW X5 [G05, F95] 08.18→","Push Button 19mm",650,500,350
+BMW,X6,"BMW X6 [E71,E72] 03.08-09.11","Side Pin 22mm",600,500,
+BMW,X6,"BMW X6 [E71,E72] 10.11-06.14","Push Button 19mm",600,500,
+BMW,X6,"BMW X6 [F16,F86] 08.14-07.19","Hook 9x3",600,500,
+BMW,X6,"BMW X6 [G06, F96] 08.19→","Push Button 19mm",650,500,
+BMW,X7,"BMW X7 [G07] 03.19→","Push Button 19mm",650,500,
+BMW,XM,"BMW XM [G09] 01.23→","Push Button 19mm",650,500,350
+BMW,Z3,"BMW Z3 [E36, E37] 03.95-09.02","Hook 9x3",500,500,
+BMW,"Z3 Coupe","BMW Z3 Coupe [E36, E38] 09.97-06.02","Hook 9x3",500,500,280
+BMW,Z4,"BMW Z4 [E85] 10.02-03.09","Hook 9x3",530,500,
+BMW,Z4,"BMW Z4 [E89] 05.09-08.16","Hook 9x3",550,500,
+BMW,Z4,"BMW Z4 [G29] 02.19→","Push Button 19mm",580,530,
+BMW,"Z4 Coupe","BMW Z4 Coupe [E86] 03.06-03.09","Hook 9x3",530,500,
+BMW,Z8,"BMW Z8 [E52] 06.00-06.03","Hook 9x3",530,530,
+BYD,"Atto 3","BYD Atto 3 01.22→","Push Button 19mm",600,425,300
+BYD,"Destroyer 05","BYD Destroyer 05 05.22→","Push Button 16mm",600,400,
+BYD,Dolphin,"BYD Dolphin 04.21→","Push Button 19mm",600,400,
+BYD,e2,"BYD e2 04.19-04.23","Hook 9x3",600,400,
+BYD,e6,"BYD e6 05.10-11.21","Hook 9x3",650,350,350
+BYD,F0,"BYD F0 09.08-09.14","Hook 9x3",600,,
+BYD,F3,"BYD F3 03.05-06.14","Hook 9x3",600,400,
+BYD,F3-R,"BYD F3-R 09.07-08.14","Hook 9x3",600,400,
+BYD,F6,"BYD F6 01.07-12.12","Hook 9x3",650,450,
+BYD,"Flyer II","BYD Flyer II 01.05-12.08","Hook 9x3",450,450,
+BYD,"Frigate 07","BYD Frigate 07 12.22→","Push Button 16mm",600,450,210
+BYD,Han,"BYD Han [EV, DM, DM-i] 04.20→","Push Button 19mm",650,480,
+BYD,"Han L","BYD Han L 01.25→",,,,
+BYD,Qin,"BYD Qin Plus [EV, DM, DM-i] 01.21→","Push Button 19mm",650,400,
+BYD,S6,"BYD S6 05.11-12.16","Hook 9x3",650,550,355
+BYD,"Sea Lion 07","BYD Sea Lion 07 03.25→","Push Button 16mm",650,400,
+BYD,Seagull,"BYD Seagull 04.23→","Hook 9x3",650,,
+BYD,Seal,"BYD Seal 05.22→","Push Button 19mm",600,450,
+BYD,Seal,"BYD Seal U 12.22→","Push Button 19mm",600,450,255
+BYD,Song,"BYD Song Max [DM, EV] 09.17→","Push Button 19mm",650,350,250
+BYD,Song,"BYD Song Plus 09.20→","Push Button 19mm",625,480,255
+BYD,Song,"BYD Song Pro 01.19→","Push Button 19mm",600,400,250
+BYD,Tang,"BYD Tang I 01.15-12.18","Hook 9x3",600,550,355
+BYD,Tang,"BYD Tang II 09.18→","Push Button 19mm",650,400,350
+BYD,"Tang L","BYD Tang L 01.25→",,,,
+BYD,Yuan,"BYD Yuan 03.16-03.21","Push Button 19mm",600,400,275
+BYD,Yuan,"BYD Yuan EV 01.20→","Push Button 19mm",600,400,254
+BYD,Yuan,"BYD Yuan Plus 07.21→","Push Button 19mm",600,425,300
+GAZ,Gazelle,"GAZ Gazelle [3302,2705,3221] 10.93→","Hook 9x4",500,500,
+GAZ,Gazelle,"GAZ Gazelle Next [A2,A6] 01.13→","Hook 9x3",550,530,
+GAZ,Gazelle,"GAZ Gazelle NN [220] 09.19→","Hook 9x3",550,550,
+GAZ,Sobol,"GAZ Sobol [2217,2310,2752] 01.94→","Hook 9x3",500,500,
+GAZ,Sobol,"GAZ Sobol NN [A31S,A32S] 07.22→","Hook 9x3",550,530,
+GAZ,Volga,"GAZ Volga 01.86-01.96","Hook 9x3",400,400,
+GAZ,Volga,"GAZ Volga 3110 01.96-01.05","Hook 9x3",400,400,
+GAZ,Volga,"GAZ Volga 31105 01.04-12.10","Hook 9x3",400,400,
+GAZ,"Volga Kombi","GAZ Volga Kombi 01.97-12.08","Hook 9x3",400,400,
+GAZ,"Volga Siber","GAZ Volga Siber 01.08-12.10","Hook 9x3",550,550,
+GAZ,"ГАЗ-3310 Валдай","GAZ ГАЗ-3310 Валдай 01.03-12.15","Hook 9x3",500,500,
+Geely,Atlas,"Geely Atlas [NL-3] 10.17-12.22","Side Pin 22mm",600,430,300
+Geely,Atlas,"Geely Atlas II [FX11-J1] 01.23→","Push Button 16mm",600,400,350
+Geely,"Atlas Pro","Geely Atlas Pro [NL-3B] 06.19→","MG (GWB071)",600,425,280
+Geely,Azkarra,"Geely Azkarra [NL-3] 04.20→","MG (GWB071)",600,425,300
+Geely,"Belgee X50","Geely Belgee X50 05.23→","Top lock",600,450,
+Geely,Binyue,"Geely Binyue Cool 08.22→","Push Button 19mm",600,450,280
+Geely,Boyue,"Geely Boyue [NL-3] 03.16→","Push Button 16mm",600,425,300
+Geely,"Boyue Cool","Geely Boyue Cool [G426] 01.23→","Push Button 16mm",600,400,350
+Geely,"Boyue L","Geely Boyue L [FX11] 08.22→","Push Button 16mm",600,400,
+Geely,"Boyue Pro","Geely Boyue Pro [NL-3B] 07.19-09.21","MG (GWB071)",600,425,300
+Geely,Cityray,"Geely Cityray 09.24→","Push Button 19mm",600,450,300
+Geely,Coolray,"Geely Coolray [SX11LA] 02.20→","Push Button 19mm",600,450,280
+Geely,"Emgrand 7","Geely Emgrand 7 I 01.16-12.18","Hook 9x3",600,400,
+Geely,"Emgrand 7","Geely Emgrand 7 I рестайлинг 01.18-02.21","Push Button 19mm",550,430,
+Geely,"Emgrand 7","Geely Emgrand 7 II [SS11] 05.21→","Push Button 16mm",600,430,
+Geely,"Emgrand EC7","Geely Emgrand EC7 01.10-12.16","Hook 9x3",600,400,300
+Geely,"Emgrand GT","Geely Emgrand GT 05.15-10.21","Pinch Tab",600,450,
+Geely,"Emgrand X7","Geely Emgrand X7 [NL1] 03.14-12.15","Hook 9x3",550,450,300
+Geely,"Emgrand X7","Geely Emgrand X7 [NL4] 01.18→","Push Button 19mm",550,450,300
+Geely,"Emgrand X7","Geely Emgrand X7 01.16-12.19","Hook 9x3",550,450,300
+Geely,EX5,"Geely EX5 E245 07.24→","MG (GWB071)",600,475,300
+Geely,FC,"Geely FC Vision 01.05-12.11","Hook 9x3",600,400,
+Geely,Galaxy,"Geely Galaxy E5 07.24→","MG (GWB071)",600,475,310
+Geely,Galaxy,"Geely Galaxy Starship 7 11.24→","Push Button 16mm",600,475,320
+Geely,GC6,"Geely GC6 01.14-12.16","Hook 9x3",600,400,
+Geely,Geometry,"Geely Geometry A 01.19→","Push Button 19mm",600,400,
+Geely,Geometry,"Geely Geometry C 01.19→","Push Button 19mm",600,400,
+Geely,Geometry,"Geely Geometry E 04.22→","Push Button 19mm",550,400,
+Geely,Geometry,"Geely Geometry M6 09.22→","Push Button 16mm",600,430,
+Geely,GS,"Geely GS 01.17→","Push Button 19mm",600,425,
+Geely,Jiaji,"Geely Jiaji 03.19→","Push Button 19mm",600,450,255
+Geely,Knewstar,"Geely Knewstar 001 10.24→","MG (GWB071)",600,430,
+Geely,"LC (Panda)","Geely LC (Panda) Cross 01.10-10.18","Hook 9x3",650,,300
+Geely,MK,"Geely MK 07.08-12.13","Hook 9x3",530,360,
+Geely,"MK Cross","Geely MK Cross 01.11-05.16","Hook 9x3",530,380,350
+Geely,Monjaro,"Geely Monjaro [KX11] 01.21→","Push Button 19mm",600,425,280
+Geely,MR,"Geely MR 01.03-12.06","Hook 9x3",450,450,
+Geely,Okavango,"Geely Okavango [VX11-A1] 11.22→","MG (GWB071)",600,425,250
+Geely,Otaka,"Geely Otaka [CK-1] 02.08-12.16","Hook 9x3",530,450,
+Geely,Preface,"Geely Preface [FS11] 09.20→","Push Button 16mm",580,450,
+Geely,Tugella,"Geely Tugella [FY11] 11.18-09.24","MG (GWB071)",600,425,
+Geely,Vision,"Geely Vision [FC] 09.06-12.11","Hook 9x3",600,400,
+Geely,Vision,"Geely Vision X3/X3 Pro 12.15-02.22","Push Button 19mm",550,450,
+Geely,Vision,"Geely Vision X6/X6 Pro 12.15-02.22","Push Button 19mm",550,450,
+Genesis,G70,"Genesis G70 [IK] 04.18→","Hook 9x3",650,450,
+Genesis,G80,"Genesis G80 [DH] 07.17-03.20","Hook 9x3",650,400,
+Genesis,G80,"Genesis G80 [RG3] 03.20→","Hook 9x3",650,400,
+Genesis,G90,"Genesis G90 I [HI] 09.16-12.22","Hook 9x3",650,400,
+Genesis,G90,"Genesis G90 II [RS4] 12.21→","Hook 9x3",650,500,
+Genesis,GV60,"Genesis GV60 09.21→","Hook 9x3",600,450,
+Genesis,GV70,"Genesis GV70 [JK1] 07.21→","Hook 9x3",650,450,
+Genesis,GV80,"Genesis GV80 [JX1] 01.20→","Hook 9x3",650,450,
+Genesis,"GV80 Coupe","Genesis GV80 Coupe [JX1C] 11.23→","Hook 9x3",650,450,
